@@ -20,7 +20,7 @@ Electrical Engineering undergrad at **Namal University** with hands-on experienc
 - **[Free-Space Optical Channel Model](https://github.com/fatima-tu-zahrah/free-space-optical-channel)**: atmospheric turbulence, beam wander and scintillation for quantum links
 - **[Finite-Key Security Analysis](https://github.com/fatima-tu-zahrah/finite-key-satellite-qkd)**: how much secure key survives a short satellite pass
 - **[CubeSat QKD Payload Link Budget Tool](https://github.com/fatima-tu-zahrah/cubesat-qkd-link-budget)**: sizing optics, pointing and detectors for a small-satellite quantum transmitter
-- **Global QKD Network Planner**: satellite constellation vs fiber with trusted nodes
+- **[Global QKD Network Planner](https://github.com/fatima-tu-zahrah/global-qkd-network-planner)**: satellite constellation vs fiber with trusted nodes
 - **Advanced Guided CanSat System with Self-Steering and Live Video**: Final Year Project
 - **RV32I Pipelined Processor (VHDL) with Wishbone-Based SoC Integration**: GCC-compatible; Computer Architecture semester project
 
