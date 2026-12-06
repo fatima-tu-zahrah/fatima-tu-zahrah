@@ -4,22 +4,32 @@
 
 ### About me
 
-I'm an Electrical Engineering student from Pakistan, focused on **space-based quantum communication** — using satellites to send quantum keys and entangled photons between distant points on Earth, for communication that can't be secretly intercepted.
+Electrical Engineering undergrad at **Namal University** with hands-on experience in embedded systems, control systems, communication systems and satellite educational models. I'm working toward a career in **satellite and space systems**, with a growing interest in space-based quantum communication.
 
-### What I'm working on
+### Experience
 
-- Quantum Key Distribution (BB84, E91) and how it moves from fiber to satellite links
-- Free-space optical communication and satellite-to-ground link budgets
-- Simulating quantum protocols in Python and Qiskit
-- Core EE: signals and systems, electromagnetics, communication theory
+- **Intern** — Satellite Research and Development Center (SRDC), SUPARCO Lahore · *Jun 2026 – Aug 2026*
+- **Satellite Systems Intern** — Space Research Centre, UCP Lahore · *Aug 2025 – Oct 2025*
+  Built a basic CanSat and helped organize National CanSat Workshops at LUMS, UCP, ITU and UET Lahore
+- **Undergrad Research Assistant** — Center for AI and BigData, Namal University · *Feb 2024 – Jan 2025*
 
-### Tools
+### Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,matlab,cpp,git,linux,vscode&theme=dark" alt="Python, MATLAB, C++, Git, Linux, VS Code"/>
-</p>
+- **Advanced Guided CanSat System with Self-Steering and Live Video** — Final Year Project
+- **RV32I Pipelined Processor (VHDL) with Wishbone-Based SoC Integration** — GCC-compatible; Computer Architecture semester project
 
-Qiskit · NumPy · Jupyter · Simulink · LaTeX
+### Skills
+
+**Design & simulation:** MATLAB · HFSS · ETAP · Proteus · SolidWorks · EasyEDA · Cisco Packet Tracer
+**Hardware:** ESP32 · Teensy 4.0
+**Other:** Linux · VHDL
+
+### Recognition
+
+- National CanSat Competition 2025 — Certificate of Achievement (SUPARCO I RESOLVE)
+- TEDx Namal — Speaker
+- Summer School on RISC-V Systems for Industrial Applications — Namal University
+- Volunteer, Sahil — ran child-safety awareness seminars in 9 schools
 
 ### Contact
 
