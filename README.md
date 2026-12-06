@@ -9,7 +9,7 @@ Electrical Engineering undergrad at **Namal University** with hands-on experienc
 ### Experience
 
 - **Intern** — Satellite Research and Development Center (SRDC), SUPARCO Lahore · *Jun 2026 – Aug 2026*
-- **Satellite Systems Intern** — Space Research Centre, UCP Lahore · *Aug 2025 – Oct 2025*
+- **Satellite Systems Intern** — Space Research Centre, UCP Lahore · *Aug 2025 – Oct 2025*<br>
   Built a basic CanSat and helped organize National CanSat Workshops at LUMS, UCP, ITU and UET Lahore
 - **Undergrad Research Assistant** — Center for AI and BigData, Namal University · *Feb 2024 – Jan 2025*
 
@@ -20,8 +20,8 @@ Electrical Engineering undergrad at **Namal University** with hands-on experienc
 
 ### Skills
 
-**Design & simulation:** MATLAB · HFSS · ETAP · Proteus · SolidWorks · EasyEDA · Cisco Packet Tracer
-**Hardware:** ESP32 · Teensy 4.0
+**Design & simulation:** MATLAB · HFSS · ETAP · Proteus · SolidWorks · EasyEDA · Cisco Packet Tracer<br>
+**Hardware:** ESP32 · Teensy 4.0<br>
 **Other:** Linux · VHDL
 
 ### Recognition
