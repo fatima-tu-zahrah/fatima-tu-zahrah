@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Fatima Tu Zahra — Electrical Engineering, Space-Based Quantum Communication" width="100%"/>
+  <img src="banner.svg" alt="Fatima Tu Zahra — Electrical Engineering Undergrad" width="100%"/>
 </p>
 
 ### About me
