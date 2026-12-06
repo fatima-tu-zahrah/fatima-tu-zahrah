@@ -17,14 +17,15 @@ Electrical Engineering undergrad at **Namal University** with hands-on experienc
 
 **Space-based quantum communication**
 
-| Project | Status |
-|---|---|
-| [Satellite-to-Ground QKD Simulator](https://github.com/fatima-tu-zahrah/satellite-qkd-simulator): LEO pass geometry, optical downlink losses, decoy-state BB84 key rate and eavesdropper detection | Done |
-| Satellite Entanglement Distribution: dual-downlink E91 / BBM92 link between two distant ground stations | Upcoming |
-| Free-Space Optical Channel Model: atmospheric turbulence, beam wander and scintillation for quantum links | Upcoming |
-| Finite-Key Security Analysis: how much secure key survives a short satellite pass | Upcoming |
-| CubeSat QKD Payload Link Budget Tool: sizing optics, pointing and detectors for a small-satellite quantum transmitter | Upcoming |
-| Global QKD Network Planner: satellite constellation vs fiber with trusted nodes | Upcoming |
+- **[Satellite-to-Ground QKD Simulator](https://github.com/fatima-tu-zahrah/satellite-qkd-simulator)**: LEO pass geometry, optical downlink losses, decoy-state BB84 key rate and eavesdropper detection
+
+*Currently building:*
+
+- **Satellite Entanglement Distribution**: dual-downlink E91 / BBM92 link between two distant ground stations
+- **Free-Space Optical Channel Model**: atmospheric turbulence, beam wander and scintillation for quantum links
+- **Finite-Key Security Analysis**: how much secure key survives a short satellite pass
+- **CubeSat QKD Payload Link Budget Tool**: sizing optics, pointing and detectors for a small-satellite quantum transmitter
+- **Global QKD Network Planner**: satellite constellation vs fiber with trusted nodes
 
 **Satellites & embedded systems**
 
@@ -45,14 +46,6 @@ Electrical Engineering undergrad at **Namal University** with hands-on experienc
 
 **Hardware & digital design**<br>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/> <img src="https://img.shields.io/badge/Teensy%204.0-4b5563?style=for-the-badge" alt="Teensy 4.0"/> <img src="https://img.shields.io/badge/VHDL-5b21b6?style=for-the-badge" alt="VHDL"/> <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V"/>
-
-### Recognition
-
-- **Winner: Best FYP 3-Minute Presentation Award**
-- National CanSat Competition 2025 — Certificate of Achievement (SUPARCO I RESOLVE)
-- TEDx Namal — Speaker
-- Summer School on RISC-V Systems for Industrial Applications — Namal University
-- Volunteer, Sahil — ran child-safety awareness seminars in 9 schools
 
 ### Contact
 
