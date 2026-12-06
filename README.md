@@ -15,20 +15,12 @@ Electrical Engineering undergrad at **Namal University** with hands-on experienc
 
 ### Projects
 
-**Space-based quantum communication**
-
 - **[Satellite-to-Ground QKD Simulator](https://github.com/fatima-tu-zahrah/satellite-qkd-simulator)**: LEO pass geometry, optical downlink losses, decoy-state BB84 key rate and eavesdropper detection
-
-*Currently building:*
-
 - **Satellite Entanglement Distribution**: dual-downlink E91 / BBM92 link between two distant ground stations
 - **Free-Space Optical Channel Model**: atmospheric turbulence, beam wander and scintillation for quantum links
 - **Finite-Key Security Analysis**: how much secure key survives a short satellite pass
 - **CubeSat QKD Payload Link Budget Tool**: sizing optics, pointing and detectors for a small-satellite quantum transmitter
 - **Global QKD Network Planner**: satellite constellation vs fiber with trusted nodes
-
-**Satellites & embedded systems**
-
 - **Advanced Guided CanSat System with Self-Steering and Live Video**: Final Year Project
 - **RV32I Pipelined Processor (VHDL) with Wishbone-Based SoC Integration**: GCC-compatible; Computer Architecture semester project
 
