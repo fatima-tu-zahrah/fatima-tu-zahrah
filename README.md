@@ -17,7 +17,7 @@ Electrical Engineering undergrad at **Namal University** with hands-on experienc
 
 - **[Satellite-to-Ground QKD Simulator](https://github.com/fatima-tu-zahrah/satellite-qkd-simulator)**: LEO pass geometry, optical downlink losses, decoy-state BB84 key rate and eavesdropper detection
 - **[Satellite Entanglement Distribution](https://github.com/fatima-tu-zahrah/satellite-entanglement-distribution)**: dual-downlink E91 / BBM92 link between two distant ground stations
-- **Free-Space Optical Channel Model**: atmospheric turbulence, beam wander and scintillation for quantum links
+- **[Free-Space Optical Channel Model](https://github.com/fatima-tu-zahrah/free-space-optical-channel)**: atmospheric turbulence, beam wander and scintillation for quantum links
 - **Finite-Key Security Analysis**: how much secure key survives a short satellite pass
 - **CubeSat QKD Payload Link Budget Tool**: sizing optics, pointing and detectors for a small-satellite quantum transmitter
 - **Global QKD Network Planner**: satellite constellation vs fiber with trusted nodes
