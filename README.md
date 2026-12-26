@@ -10,7 +10,7 @@ I am an Electrical Engineering undergraduate at **Namal University**. I have pra
 
 | Role | Organisation | Period |
 |---|---|---|
-| Communication Systems Intern | Satellite Research and Development Center (SRDC), SUPARCO, Lahore | Jun 2026 – Aug 2026 |
+| Communication Systems Intern | Satellite Research and Development Center (SRDC), SUPARCO, Lahore | 10 Jul 2026 – 10 Sep 2026 |
 | Satellite Systems Intern | Space Research Centre, UCP, Lahore | Aug 2025 – Oct 2025 |
 | Undergraduate Research Assistant | Center for AI and BigData, Namal University | Feb 2024 – Jan 2025 |
 
